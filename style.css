@@ -1,0 +1,61 @@
+.cookie {
+    width: 250px;
+    cursor: pointer;
+    /* Nodrošina plūstošu pāreju starp stāvokļiem */
+    transition: transform 0.15s cubic-bezier(0.175, 0.885, 0.32, 1.275), filter 0.2s;
+    user-select: none; /* Neļauj nejauši iezīmēt SVG kā tekstu */
+}
+
+/* Efekts, kad pele tiek uzvirzīta virs cepuma */
+.cookie:hover {
+    transform: scale(1.05); /* Cepums kļūst nedaudz lielāks */
+    filter: brightness(1.05) drop-shadow(0 5px 15px rgba(0,0,0,0.1));
+}
+
+/* Efekts brīdī, kad cepums tiek nospiests */
+.cookie:active {
+    transform: scale(0.95); /* Cepums "iespiežas" uz iekšu */
+    filter: brightness(0.9); /* Kļūst nedaudz tumšāks */
+}
+
+body {
+    height: 90vh;
+    display: flex; 
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    background: radial-gradient(circle, #f3d19e 0%, #c48843 100%);
+    color: #3d2314; /* Tumšs teksts labākam kontrastam */
+}
+
+.scoreContainer{
+    display: flex;
+    align-items: center;
+    gap: 10px;
+}
+
+.marketHeading { 
+    font: bold 2rem sans-serif;
+    color: #ab7435;
+    text-align: center;
+    text-transform: uppercase;
+    margin-bottom: 20px;
+}
+
+.marketUpgrade {
+    display: block;
+    width: 100%;
+    max-width: 250px;
+    margin: 10px auto;
+    padding: 10px;
+    font-weight: bold;
+    color: #fff;
+    background: #8b5a2b;
+    border: 2px solid #5c3a1a;
+    border-radius: 6px;
+    cursor: pointer;
+}
+
+/* Īss efekts uzbraucot ar peli, lai poga reaģētu */
+.marketUpgrade:hover { background: #9c6736; }
+.marketUpgrade:active { transform: scale(0.98); }
